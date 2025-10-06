@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Android Development Quiz</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 id="quiz-title">Android Development Quiz</h1>
+            <p id="quiz-description">Test your knowledge of Android development</p>
+        </div>
+        <div class="progress-bar">
+            <div class="progress" id="progress"></div>
+        </div>
+        
+        <div class="quiz-container" id="quiz">
+            <div class="question-count" id="question-count">Question 1 of 5</div>
+            <div class="question-text" id="question-text">Loading questions...</div>
+            <div class="options-container" id="options-container">
+                <!-- Options will be populated by JavaScript -->
+            </div>
+            <div class="navigation">
+                <button id="prev-btn">Previous</button>
+                <button id="next-btn">Next</button>
+                <button id="submit-btn" style="display: none;">Submit</button>
+            </div>
+        </div>
+        
+        <div class="scorecard" id="scorecard">
+            <h2>Your Score</h2>
+            <div class="score" id="score">0%</div>
+            <div class="score-text" id="score-text">You can do better! Keep learning.</div>
+            <button class="restart-btn" id="restart-btn">Take Quiz Again</button>
+            
+            <div class="review-section" id="review-section">
+                <!-- Review content will be populated by JavaScript -->
+            </div>
+            
+            <div class="action-buttons">
+                <button class="btn btn-secondary" id="share-btn">Share This Quiz</button>
+                <button class="btn btn-primary" id="create-btn">Create Your Own Quiz</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="quiz.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Android Quiz Admin</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="admin-container">
+        <div class="header">
+            <h1>Android Quiz Creator</h1>
+            <p>Create and share your custom Android development quizzes</p>
+        </div>
+        
+        <div class="admin-content">
+            <div class="form-section">
+                <div class="form-group">
+                    <label for="quiz-title-input">Quiz Title:</label>
+                    <input type="text" id="quiz-title-input" placeholder="Enter quiz title" value="Android Development Quiz">
+                </div>
+                
+                <div class="form-group">
+                    <label for="quiz-description-input">Quiz Description:</label>
+                    <input type="text" id="quiz-description-input" placeholder="Enter quiz description" value="Test your knowledge of Android development">
+                </div>
+                
+                <div class="form-group">
+                    <label for="question-text">Question:</label>
+                    <textarea id="question-text" placeholder="Enter your question here"></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label>Options (mark the correct answer):</label>
+                    <div id="options-container">
+                        <div class="option-row">
+                            <input type="text" placeholder="Option 1" class="option-input">
+                            <input type="radio" name="correct-option" value="0" checked>
+                        </div>
+                        <div class="option-row">
+                            <input type="text" placeholder="Option 2" class="option-input">
+                            <input type="radio" name="correct-option" value="1">
+                        </div>
+                        <div class="option-row">
+                            <input type="text" placeholder="Option 3" class="option-input">
+                            <input type="radio" name="correct-option" value="2">
+                        </div>
+                        <div class="option-row">
+                            <input type="text" placeholder="Option 4" class="option-input">
+                            <input type="radio" name="correct-option" value="3">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="action-buttons">
+                    <button id="add-question-btn" class="btn btn-primary">Add Question</button>
+                    <button id="add-option-btn" class="btn btn-secondary">Add Option</button>
+                </div>
+            </div>
+            
+            <div class="preview-section">
+                <h3>Questions Added (<span id="question-count">0</span>)</h3>
+                <div class="question-list" id="question-list">
+                    <p class="empty-state">No questions added yet. Start by adding your first question.</p>
+                </div>
+                
+                <div class="url-section">
+                    <h3>Share Your Quiz</h3>
+                    <div class="url-display">
+                        <input type="text" id="quiz-url" readonly placeholder="Generate a URL to share your quiz">
+                        <div class="url-actions">
+                            <button id="generate-url-btn" class="btn btn-primary">Generate URL</button>
+                            <button id="copy-url-btn" class="btn btn-secondary">Copy URL</button>
+                            <button id="test-quiz-btn" class="btn btn-primary">Test Quiz</button>
+                        </div>
+                    </div>
+                    
+                    <div class="export-section">
+                        <button id="export-json-btn" class="btn btn-secondary">Export as JSON</button>
+                        <button id="import-json-btn" class="btn btn-secondary">Import from JSON</button>
+                        <button id="reset-quiz-btn" class="btn btn-danger">Reset Quiz</button>
+                    </div>
+                </div>
+                
+                <div class="navigation">
+                    <a href="index.html" class="btn btn-secondary">Back to Quiz</a>
+                    <a href="share.html" class="btn btn-primary">Discover Quizzes</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <input type="file" id="import-file" style="display: none;" accept=".json">
+    <script src="admin.js"></script>
+</body>
+</html>
